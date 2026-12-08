@@ -1,0 +1,14 @@
+*.deb
+*.ddeb
+*.buildinfo
+*.changes
+*.log
+*.env
+**/*google*keys*
+**/*secret*
+**/*.gpg
+**/*.asc.private
+out/
+build/
+dist/
+pool/
