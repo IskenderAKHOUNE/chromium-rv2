@@ -1,0 +1,12 @@
+is_official_build = true
+is_debug = false
+target_cpu = "riscv64"
+treat_warnings_as_errors = false
+chrome_pgo_phase = 0
+use_debug_fission = false
+symbol_level = 1
+riscv_mcpu = "spacemit-x60"
+proprietary_codecs = true
+ffmpeg_branding = "Chrome"
+enable_widevine = true
+use_gnome_keyring = true
