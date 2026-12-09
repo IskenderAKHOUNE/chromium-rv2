@@ -29,6 +29,37 @@ Unofficial Chromium stable builds for the **Orange Pi RV2 8 GB** and its **Space
 
 Compilation support must not be confused with functional DRM, sync, or GPU support.
 
+## Previous unstable build — 161.0.8206.0
+
+The former development build remains available alongside Stable. It targets the same RV2 hardware and uses revision `ea4e04e94253e186e8cc4f3c62db0b60837dddd9`.
+
+- **Archive:** [chromium-rv2-unstable 161.0.8206.0 riscv64](https://files.catbox.moe/4j6d1y.zst)
+- **Size:** 172,134,662 bytes
+- **SHA-256:** `e4cf17f3988c80f97c09c8dafdbc57b74688af2c85c5c3da22b291ea6f9ce30f`
+- **Metadata:** [`artifacts/chromium-rv2-unstable_161.0.8206.0-1_riscv64.json`](artifacts/chromium-rv2-unstable_161.0.8206.0-1_riscv64.json)
+
+The archive was only recompressed at a higher Zstandard level; its uncompressed payload is unchanged. Download integrity and Zstandard integrity were verified after publication.
+
+Validated on the RV2: native RISC-V execution, headless V8/HTTPS, local VP9 playback, X11, WebGL through SwiftShader, and Seccomp mode 2 on GPU/renderer processes. Widevine/CDM playback, YouTube streaming, Google Sync, and hardware GPU/VPU acceleration are **not validated**.
+
+Isolated installation without replacing Stable or the system browser:
+
+```bash
+curl -fL --retry 4 --retry-all-errors \
+  https://files.catbox.moe/4j6d1y.zst \
+  -o chromium-rv2-unstable-161.0.8206.0-riscv64.tar.zst
+
+echo 'e4cf17f3988c80f97c09c8dafdbc57b74688af2c85c5c3da22b291ea6f9ce30f  chromium-rv2-unstable-161.0.8206.0-riscv64.tar.zst' \
+  | sha256sum -c -
+
+sudo mkdir -p /opt/chromium-rv2-unstable
+sudo tar --zstd -xf chromium-rv2-unstable-161.0.8206.0-riscv64.tar.zst \
+  -C /opt/chromium-rv2-unstable --strip-components=1
+/opt/chromium-rv2-unstable/chromium --version
+```
+
+This historical archive does not contain the Stable package's setuid `chrome-sandbox` helper. Do not copy that helper from another Chromium version and do not use `--no-sandbox` as a workaround.
+
 ## Direct installation
 
 This method installs the complete package and verifies its exact SHA-256 before installation:
