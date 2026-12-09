@@ -2,6 +2,16 @@
 
 Unofficial Chromium stable builds for the **Orange Pi RV2 8 GB** and its **SpacemiT X60 / Ky X1 RISC-V CPU**. The browser is compiled for `riscv64`; it is not an emulated x86 build.
 
+## Generic TF-card desktop image
+
+A separate generic 16 GiB raw image is prepared for TF-card use: Xfce, Chromium stable, Synaptic and a fresh first-boot Nextcloud setup, without the original personal account, SSH keys, Tailscale state, Wi-Fi secrets or private Nextcloud data.
+
+- **Guide:** [Generic Orange Pi RV2 TF-card desktop image](docs/PUBLIC_TFCARD_IMAGE.md)
+- **Manifest:** [`artifacts/orangepi-rv2-public-tfcard-v1.json`](artifacts/orangepi-rv2-public-tfcard-v1.json)
+- **Compressed size:** 1,998,641,565 bytes
+- **SHA-256:** `5f0a4960e2307e3d591b99c11154f6512cd058a0bf5eba1b84f6e5bbc2d8111b`
+- **Hardware boot status:** offline tests passed; physical TF-card boot remains untested until a card is available.
+
 ## Current build
 
 | Item | Value |
