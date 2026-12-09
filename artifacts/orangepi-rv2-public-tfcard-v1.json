@@ -1,0 +1,22 @@
+{
+  "name": "orangepi-rv2-riscv64-desktop.img.zst",
+  "format": "raw-mbr-ext4-zstd",
+  "target": "Orange Pi RV2 / SpacemiT X60 / Ky X1",
+  "architecture": "riscv64",
+  "raw_bytes": 17179869184,
+  "compressed_bytes": 1998641565,
+  "sha256": "5f0a4960e2307e3d591b99c11154f6512cd058a0bf5eba1b84f6e5bbc2d8111b",
+  "root_uuid": "52763247-5276-3247-9000-527632475276",
+  "generic_user": "orangepi",
+  "chromium": "159.0.8154.58",
+  "nextcloud": "35.0.2",
+  "offline_tests": {
+    "chromium_headless_with_sandbox": "pass",
+    "nextcloud_sqlite_disposable_install": "pass",
+    "ext4": "pass",
+    "identity_scan": "pass_with_hunspell_lexical_exclusion",
+    "private_key_scan": "pass",
+    "zstd": "pass"
+  },
+  "physical_tfcard_boot": "not_tested_tfcard_absent"
+}
