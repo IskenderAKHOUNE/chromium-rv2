@@ -183,9 +183,7 @@ Orange Pi RV2 Chromium, RISC-V desktop, SpacemiT X60 Linux, riscv64 Chromium bui
 
 ### Hashtags
 
-#OrangePiRV2 #RISCV #RISCVD desktop #Linux #Chromium #Armbian #Ubuntu #SBC #OpenSource #Nextcloud
-
-Use `#RISCVDesktop` instead of the spaced form above if the platform does not normalize hashtags automatically.
+#OrangePiRV2 #RISCV #RISCVDesktop #Linux #Chromium #Armbian #Ubuntu #SBC #OpenSource #Nextcloud
 
 ### Pinned-comment template
 
