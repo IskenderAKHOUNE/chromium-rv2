@@ -13,7 +13,11 @@ grep -q '^STABLE_BUILD_STATUS=SUCCESS$' "$STATE_FILE"
 VERSION=$(awk -F= '/^GOOGLE_STABLE_VERSION=/{print $2}' "$STATE_FILE" | tail -n1)
 test -n "$VERSION"
 DEB="$HOME_DIR/artifacts/chromium-browser-stable_${VERSION}-1_riscv64.deb"
-runuser -u builder -- "$SCRIPTS/package-stable-deb.sh" "$VERSION"
+if [[ ! -s "$DEB" ]]; then
+  runuser -u builder -- "$SCRIPTS/package-stable-deb.sh" "$VERSION"
+else
+  echo "Réutilisation du paquet validé existant : $DEB"
+fi
 runuser -u builder -- "$SCRIPTS/build-signed-apt-repo.sh" "$DEB"
 FPR=$(runuser -u builder -- gpg --homedir "$HOME_DIR/.gnupg" --list-keys --with-colons | awk -F: '/^fpr:/ {print $10; exit}')
 {
