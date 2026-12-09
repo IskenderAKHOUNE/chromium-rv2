@@ -1,0 +1,24 @@
+Architectures: riscv64
+Codename: stable
+Components: main
+Date: Wed, 09 Dec 2026 09:43:04 +0000
+Description: Chromium stable for Orange Pi RV2
+Label: Chromium RV2 riscv64
+Origin: Chromium RV2
+Suite: stable
+MD5Sum:
+ 2af33ad7d55eac8751aa598b8a511504              205 Release
+ df36b36bdeedc0b3fe5248d42d66a0ae             1487 main/binary-riscv64/Packages
+ 3e4d84440e2698ede6ef3f2a159f6c99              849 main/binary-riscv64/Packages.gz
+SHA1:
+ 50d37cada6db5f69bc0a6a6781a791ce1593d580              205 Release
+ 34ea8cdcdde4957200f0059180cd17406f278eb4             1487 main/binary-riscv64/Packages
+ 2041805f25413a84c0ef55fd8069a773c5bd7b87              849 main/binary-riscv64/Packages.gz
+SHA256:
+ c52a012dcd32b343b11549f252a0c5e49361ae8a7d24110efcb47f624d8b6a74              205 Release
+ fd31e06c0f1ede8bb30a03130402b76043f2045f7a2ca262011525ce385c911d             1487 main/binary-riscv64/Packages
+ 7c2b44d826ea7034095f99bd5608127308ec9e9e4cb917d0d3b92bd9682f52d8              849 main/binary-riscv64/Packages.gz
+SHA512:
+ b4b7351bc9ec8a94fea086c09f1484320f017cbf038f81bb8a6df81ac772ddb28a00468137fa99c27172e2dcd6e5ad9b62ed9d68b4da267fb15cc9eacbe8a8d0              205 Release
+ 4d1e451fe158493f2c663ecc6aafaa1974653a8a418393006c99c144fa2a480015353a92ee0255f1c3ac3bd4d044d0b67b4ee73919e3be26135a3374178ce10a             1487 main/binary-riscv64/Packages
+ 6288002d7e5cdfd5672e336120024717d8a351f8f7141227ebabcf88a762c1da729eca56747a389380f68da9b872db5f1a9fb45e48657624092adbec0da9eb7d              849 main/binary-riscv64/Packages.gz

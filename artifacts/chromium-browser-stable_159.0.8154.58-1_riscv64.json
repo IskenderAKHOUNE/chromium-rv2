@@ -1,0 +1,13 @@
+{
+  "package": "chromium-browser-stable",
+  "version": "159.0.8154.58-1",
+  "architecture": "riscv64",
+  "target": "Orange Pi RV2 / SpacemiT X60",
+  "size": 158828832,
+  "sha256": "c00f5eb9c4b55fd0511c96471ddfc7f35f2ec91de8ee6515e5cf48caadae94b6",
+  "download_url": "https://files.catbox.moe/ux4mq1.deb",
+  "sandbox_setuid": true,
+  "widevine_playback_validated": false,
+  "google_sync_validated": false,
+  "hardware_acceleration_validated": false
+}
