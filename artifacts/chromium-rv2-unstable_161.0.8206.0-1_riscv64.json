@@ -1,0 +1,18 @@
+{
+  "channel": "unstable",
+  "package": "chromium-rv2-unstable",
+  "version": "161.0.8206.0",
+  "architecture": "riscv64",
+  "target": "Orange Pi RV2 / Spacemit X60",
+  "chromium_revision": "ea4e04e94253e186e8cc4f3c62db0b60837dddd9",
+  "archive_size": 172134662,
+  "archive_sha256": "e4cf17f3988c80f97c09c8dafdbc57b74688af2c85c5c3da22b291ea6f9ce30f",
+  "download_url": "https://files.catbox.moe/4j6d1y.zst",
+  "original_archive_sha256": "f0f86985399e06da77e337da4d9dbf6a6e2e8c4eeab0f17f81d912535c9c61ee",
+  "archive_recompressed_only": true,
+  "headless_seccomp_validated": true,
+  "youtube_validated": false,
+  "widevine_playback_validated": false,
+  "google_sync_validated": false,
+  "hardware_acceleration_validated": false
+}
